@@ -1,0 +1,5 @@
+{
+  "name": "Gemini High-Level Assistant",
+  "description": "A flexible assistant UI that dynamically generates forms based on JSON configurations to create prompts for Gemini. It supports generating various types of content, like speeches or emails, with optional document context.",
+  "requestFramePermissions": []
+}
